@@ -1,6 +1,8 @@
 # Projects
 
-Claude Projects for DeepSeek Harness: **one project = one coordinator conversation + parallel threads + project rules and memory + one progress panel.**
+Run a whole project from one DSH conversation: the coordinator splits work into parallel local-subagent threads, you see at a glance what needs you, review/accept/rename/steer any thread in place, and shared project rules and memory keep every thread informed.
+
+Claude Projects style for DeepSeek Harness: **one project = one coordinator conversation + parallel threads + project rules and memory + one progress panel.**
 
 Everything underneath already exists in DSH (sessions, local subagents, the Agent Team task board, AGENTS.md loading, session persistence). This bundle is the product layer on top.
 

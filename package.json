@@ -1,7 +1,7 @@
 {
   "name": "dsh-claude-projects",
   "version": "0.1.0",
-  "description": "Claude Projects for DeepSeek Harness: one coordinator conversation that splits work into parallel threads, with a project panel, in-panel thread chat, shared tasks and project memory.",
+  "description": "Run a whole project from one DSH conversation: split work into parallel local-subagent threads, see at a glance what needs you, review/accept/rename/steer threads in place, and keep every thread informed with shared project rules and memory.",
   "license": "MIT",
   "author": "yaduecho",
   "homepage": "https://github.com/yaduecho/dsh-claude-projects#readme",
