@@ -1,0 +1,17 @@
+# Projects bundle layer: inserts the Host row and, through `dsh.client`, its Web
+# panel. Override any value below from the profile's own cordis.patch.yml with
+# an entry that targets `id: projects`.
+- insert:
+    - id: projects
+      name: 'dsh-claude-projects'
+      config:
+        # Retained memory entries and bytes per project.
+        memoryMaxEntries: 200
+        memoryMaxBytes: 65536
+        # Memory entries and bytes injected into the coordinator and thread prompts.
+        memoryInjectEntries: 20
+        memoryInjectBytes: 4000
+        # Keep the closing message of a finished thread as a project finding.
+        autoMemory: true
+        # Absolute path of the state file; empty uses $DSH_HOME/projects/state.json.
+        stateFile: ''

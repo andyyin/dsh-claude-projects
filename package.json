@@ -1,0 +1,65 @@
+{
+  "name": "dsh-claude-projects",
+  "version": "0.1.0",
+  "description": "Claude Projects for DeepSeek Harness: one coordinator conversation that splits work into parallel threads, with a project panel, in-panel thread chat, shared tasks and project memory.",
+  "license": "MIT",
+  "author": "yaduecho",
+  "homepage": "https://github.com/yaduecho/dsh-claude-projects#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yaduecho/dsh-claude-projects.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yaduecho/dsh-claude-projects/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "claude-projects",
+    "projects",
+    "subagents",
+    "coordinator",
+    "project-memory"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  },
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "assets",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-connection",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-workspace"
+      ]
+    }
+  },
+  "scripts": {
+    "test": "node --test test/core.test.mjs test/client.test.mjs"
+  }
+}
