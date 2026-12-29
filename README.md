@@ -8,6 +8,16 @@ Everything underneath already exists in DSH (sessions, local subagents, the Agen
 
 Plugins → **Add plugin** → pick this directory, or install from GitHub: https://github.com/yaduecho/dsh-claude-projects. The bundle declares `dsh.bundle` in `package.json` and inserts one Host row (`projects`) and its Web panel. No dependencies, no build step.
 
+## Screenshots
+
+![Coordinator session with the project dock and overview panel](assets/screenshots/session.png)
+
+![Thread conversation inside the overview panel](assets/screenshots/threads.png)
+
+![Project page with shared tasks, memory, and rules](assets/screenshots/project.png)
+
+![Overview panel welcome state](assets/screenshots/full.png)
+
 ## Use
 
 1. Open **Projects** in the left sidebar.
